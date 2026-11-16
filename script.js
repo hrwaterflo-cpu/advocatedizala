@@ -14,6 +14,16 @@ document.addEventListener("DOMContentLoaded", () => {
     year.textContent = new Date().getFullYear();
   }
 
+  const alertWrap = document.getElementById("floating-wage-alert");
+  const alertClose = alertWrap?.querySelector(".alert-badge-close");
+  if (alertWrap && sessionStorage.getItem("dz_wage_alert_dismissed") === "1") {
+    alertWrap.style.display = "none";
+  }
+  alertClose?.addEventListener("click", () => {
+    alertWrap.style.display = "none";
+    sessionStorage.setItem("dz_wage_alert_dismissed", "1");
+  });
+
   // Keep the local fallback image, but prefer the supplied professional
   // photo when its remote URL is reachable.
   if (profileImage?.dataset.remoteSrc) {

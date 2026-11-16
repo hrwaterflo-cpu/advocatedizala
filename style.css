@@ -3263,11 +3263,17 @@ body{
 /* =========================================================
    FLOATING STATUTORY ALERT BUTTON (GUJARAT MINIMUM WAGE)
    ========================================================= */
-.floating-wage-alert {
+.floating-wage-alert-wrap {
   position: fixed;
   left: 20px;
   bottom: 20px;
   z-index: 88;
+  display: inline-flex;
+  align-items: center;
+}
+
+.floating-wage-alert {
+  position: relative;
   display: flex;
   align-items: center;
   gap: 12px;
@@ -3389,13 +3395,60 @@ body{
   color: #07192d;
 }
 
+.alert-badge-close {
+  position: absolute;
+  top: -7px;
+  right: -7px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: #07192d;
+  color: #ffffff;
+  font-size: 14px;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(7, 25, 45, 0.35);
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.alert-badge-close:hover {
+  background: #ef4444;
+  transform: scale(1.08);
+}
+
+/* Fix mobile menu stacking context caused by header backdrop-filter */
+body.menu-open .site-header,
+body.menu-open .site-header.scrolled {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+@media (max-width: 900px) {
+  .main-nav {
+    z-index: 1000;
+    background: #fcfaf5 !important;
+  }
+  .hero-copy,
+  .trust-item {
+    min-width: 0;
+  }
+  .site-footer {
+    padding-bottom: 92px;
+  }
+}
+
 @media (max-width: 680px) {
-  .floating-wage-alert {
+  .floating-wage-alert-wrap {
     left: 10px;
     bottom: 12px;
+    max-width: calc(100vw - 85px);
+  }
+  .floating-wage-alert {
     padding: 7px 11px 7px 7px;
     gap: 7px;
-    max-width: calc(100vw - 85px);
   }
   .alert-badge-icon {
     width: 32px;
