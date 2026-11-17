@@ -3470,3 +3470,61 @@ body.menu-open .site-header.scrolled {
 }
 
 
+
+
+/* =========================================================
+   HERO EXECUTIVE SERIF (DESIGN C: DIVYARAJSINH ZALA)
+   ========================================================= */
+.hero-name-executive {
+  margin: 0 0 24px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.hero-serif-title {
+  margin: 0 !important;
+  font-family: var(--serif), "Playfair Display", Georgia, serif !important;
+  font-size: clamp(40px, 4.8vw, 62px) !important;
+  font-weight: 700 !important;
+  color: var(--fx-navy-950) !important;
+  line-height: 1.08 !important;
+  letter-spacing: -0.025em !important;
+  background: none !important;
+  -webkit-text-fill-color: initial !important;
+}
+
+.hero-exec-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 18px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #07192d 0%, #0b2545 100%);
+  color: #dfc185;
+  font-family: var(--display), "Manrope", sans-serif;
+  font-size: clamp(11.5px, 1.35vw, 14px);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border: 1.5px solid rgba(223, 193, 133, 0.45);
+  box-shadow: 0 6px 20px rgba(7, 25, 45, 0.22), 0 0 14px rgba(223, 193, 133, 0.15);
+  transition: all 0.25s ease;
+}
+
+.hero-exec-badge:hover {
+  border-color: #dfc185;
+  box-shadow: 0 8px 24px rgba(7, 25, 45, 0.32), 0 0 20px rgba(223, 193, 133, 0.3);
+  transform: translateY(-1px);
+}
+
+@media (max-width: 600px) {
+  .hero-serif-title {
+    font-size: clamp(34px, 10vw, 46px) !important;
+  }
+  .hero-exec-badge {
+    padding: 6px 14px;
+    font-size: 10.5px;
+    letter-spacing: 0.05em;
+  }
+}
