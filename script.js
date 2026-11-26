@@ -208,5 +208,16 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     });
   });
+
+  // Back-to-top visibility toggle on scroll
+  const floatTop = document.querySelector(".float-top");
+  const updateFloatTop = () => {
+    if (floatTop) {
+      floatTop.classList.toggle("visible", window.scrollY > 280);
+    }
+  };
+  updateFloatTop();
+  window.addEventListener("scroll", updateFloatTop, { passive: true });
+
 });
 

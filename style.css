@@ -3528,3 +3528,75 @@ body.menu-open .site-header.scrolled {
     letter-spacing: 0.05em;
   }
 }
+
+
+/* =========================================================
+   AUDIT FIXES: FLOATING BUTTONS, BCI DISCLAIMER & RESPONSIVE
+   ========================================================= */
+
+/* Hide Back-to-Top button at the top of the page, show on scroll */
+.float-button.float-top {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(12px) scale(0.92);
+  transition: opacity .25s ease, visibility .25s ease, transform .25s ease, background .2s ease;
+}
+
+.float-button.float-top.visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0) scale(1);
+}
+
+/* Ensure footer has sufficient clearance for all floating widgets */
+.site-footer {
+  padding-bottom: 120px !important;
+}
+
+/* Bar Council of India Statutory Disclaimer Card */
+.bci-disclaimer-card {
+  margin: 28px 0 22px;
+  padding: 16px 20px;
+  border-radius: 12px;
+  background: rgba(7, 25, 45, 0.04);
+  border: 1px solid rgba(7, 25, 45, 0.1);
+  font-size: 11px;
+  line-height: 1.65;
+  color: #64748b;
+  text-align: left;
+}
+
+.bci-disclaimer-card strong {
+  display: block;
+  color: var(--fx-navy-950);
+  font-family: var(--display);
+  font-size: 11.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 6px;
+}
+
+.bci-disclaimer-card p {
+  margin: 0;
+}
+
+/* Navigation spacing for 1200px - 1380px laptops (prevents awkward two-line wrap) */
+@media (min-width: 901px) and (max-width: 1380px) {
+  .nav-shell {
+    gap: 12px;
+  }
+  .main-nav {
+    gap: 14px !important;
+  }
+  .main-nav a {
+    font-size: 13.5px !important;
+    padding: 6px 8px !important;
+  }
+  .nav-wage-btn {
+    padding: 6px 12px !important;
+    font-size: 12px !important;
+  }
+}

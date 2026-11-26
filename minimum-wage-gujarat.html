@@ -5,9 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Gujarat Minimum Wage Update circular under the Factories Act, 1948 (Manufacturing). Divyarajsinh Zala (Advocate), Rajkot.">
   <meta name="theme-color" content="#0b2545">
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://advocatedizala.in/minimum-wage-gujarat.html">
   <meta property="og:title" content="Gujarat Minimum Wage Update | DIVYARAJSINH ZALA (Advocate) &amp; TEAM">
   <meta property="og:description" content="Gujarat Minimum Wage Update circular under the Factories Act, 1948 (Manufacturing). Divyarajsinh Zala (Advocate), Rajkot.">
+  <meta property="og:image" content="https://advocatedizala.in/assets/profile.jpg">
+  <meta property="og:image:width" content="840">
+  <meta property="og:image:height" content="980">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Gujarat Minimum Wage Update | DIVYARAJSINH ZALA (Advocate) &amp; TEAM">
+  <meta name="twitter:description" content="Statutory Minimum Wage Rate Revisions under Factories Act, 1948 (Manufacturing) in Gujarat.">
+  <meta name="twitter:image" content="https://advocatedizala.in/assets/profile.jpg">
   <title>Gujarat Minimum Wage Update | DIVYARAJSINH ZALA (Advocate) &amp; TEAM</title>
   <link rel="canonical" href="https://advocatedizala.in/minimum-wage-gujarat.html">
 
@@ -1240,6 +1248,12 @@
     </section>
 
     <!-- 5. Bottom Skyline & Tagline -->
+      <!-- Bar Council of India Statutory Disclaimer -->
+      <div class="bci-disclaimer-card">
+        <strong>Statutory Notice (Bar Council of India):</strong>
+        <p>As per the rules of the Bar Council of India, advocates and legal advisors are not permitted to solicit work or advertise. The information provided on this website is made available solely at your request for general informational purposes only and should not be construed as legal advice, advertisement, or solicitation. By accessing this website, the user acknowledges that they are seeking information on their own initiative and that there has been no solicitation or inducement of any kind by Divyarajsinh Zala (Advocate) or team members.</p>
+      </div>
+
     <div class="flyer-bottom-tagline">
       <span class="tagline-line" aria-hidden="true"></span>
       <span class="tagline-text">Stay Informed &nbsp;|&nbsp; Stay Compliant &nbsp;|&nbsp; Grow Together</span>
@@ -1287,7 +1301,10 @@
         if (!zoneSel || !catSel || !daysInput) return;
         const z = zoneSel.value;
         const c = catSel.value;
-        const days = Math.max(1, Math.min(31, parseInt(daysInput.value, 10) || 26));
+        let rawDays = parseInt(daysInput.value, 10);
+        if (isNaN(rawDays) || rawDays < 1) rawDays = 26;
+        if (rawDays > 31) rawDays = 31;
+        const days = rawDays;
 
         const r = rates[z][c];
         const perDay = r.basic + r.vda;
