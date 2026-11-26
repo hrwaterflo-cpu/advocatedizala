@@ -1,0 +1,689 @@
+/* =========================================================
+   4K ROYAL EMERALD & BURNISHED BRASS THEME
+   Directly adapted from theantithesis.in (v4.0 Emerald)
+   Zero text changes — pure UI & Visual Theme Transformation
+   ========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap');
+
+:root {
+  --fx-navy-950: #FAF7F2;
+  --fx-navy-900: #E7E5E4;
+  --fx-navy-800: #D6D3D1;
+  --fx-blue: #C89B3C;
+  --fx-sky: #FDE68A;
+
+  --cream-50: #0b221b;
+  --cream-100: #0e2b22;
+  --cream-200: #12362c;
+  --white: #12362c;
+
+  --navy-950: #FAF7F2;
+  --navy-900: #E7E5E4;
+  --navy-800: #D6D3D1;
+  --ink: #FAF7F2;
+  --muted: #94A3B8;
+  --line: rgba(255, 255, 255, 0.12);
+
+  --gold-700: #FDE68A;
+  --gold-500: #C89B3C;
+  --gold-300: #D7AA48;
+  --gold-soft: rgba(200, 155, 60, 0.14);
+
+  --teal-700: #6EE7B7;
+  --teal-500: #10B981;
+  --teal-300: #34D399;
+  --teal-soft: rgba(16, 185, 129, 0.15);
+
+  --coral-700: #FCD34D;
+  --coral-500: #F59E0B;
+  --coral-300: #FBBF24;
+  --coral-soft: rgba(245, 158, 11, 0.14);
+
+  --shadow-sm: inset 0 1px 0 rgba(255, 255, 255, 0.10), 0 10px 25px rgba(0, 0, 0, 0.5);
+  --shadow-md: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 24px 60px -18px rgba(0, 0, 0, 0.75);
+  --shadow-lg: inset 0 1px 0 rgba(255, 255, 255, 0.15), 0 35px 80px rgba(0, 0, 0, 0.85);
+}
+
+html {
+  background: #0b221b !important;
+  color-scheme: dark !important;
+}
+
+body {
+  background: #0b221b !important;
+  color: #E7E5E4 !important;
+}
+
+::selection {
+  background: #C89B3C !important;
+  color: #0C0A09 !important;
+}
+
+/* Ambient Canvas — OLED Royal Emerald & Overhead Spotlight */
+.ambient-canvas {
+  background-color: #0b221b !important;
+  background-image: 
+    radial-gradient(ellipse 90% 50% at 50% -10%, rgba(20, 61, 50, 0.95), transparent 70%),
+    radial-gradient(circle at 85% 18%, rgba(200, 155, 60, 0.14), transparent 45%),
+    linear-gradient(135deg, #143D32 0%, #12362C 50%, #0B221B 100%) !important;
+  background-attachment: fixed !important;
+}
+
+.ambient-gold { background: radial-gradient(circle, rgba(200, 155, 60, 0.18), transparent 70%) !important; }
+.ambient-teal { background: radial-gradient(circle, rgba(16, 185, 129, 0.20), transparent 70%) !important; }
+.ambient-coral { background: radial-gradient(circle, rgba(215, 170, 72, 0.14), transparent 70%) !important; }
+.ambient-violet { background: radial-gradient(circle, rgba(20, 61, 50, 0.40), transparent 70%) !important; }
+.ambient-sky { background: radial-gradient(circle, rgba(200, 155, 60, 0.12), transparent 70%) !important; }
+
+/* Sticky 4K Glass Header */
+.site-header {
+  background: rgba(11, 34, 27, 0.92) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.10) !important;
+  backdrop-filter: blur(20px) !important;
+  -webkit-backdrop-filter: blur(20px) !important;
+}
+
+.site-header.scrolled {
+  background: rgba(7, 21, 17, 0.96) !important;
+  border-color: rgba(200, 155, 60, 0.3) !important;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6) !important;
+}
+
+.brand-seal {
+  color: #0C0A09 !important;
+  background: linear-gradient(135deg, #D7AA48 0%, #C89B3C 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.3) !important;
+  box-shadow: 0 4px 16px rgba(200, 155, 60, 0.35) !important;
+  font-weight: 900 !important;
+}
+
+.brand-copy strong { color: #FAF7F2 !important; }
+.brand-copy small { color: #C89B3C !important; }
+
+.main-nav a { color: #D6D3D1 !important; font-weight: 600 !important; }
+.main-nav a:hover, .main-nav a.active { color: #FDE68A !important; }
+.main-nav a:not(.nav-whatsapp)::after { background: linear-gradient(90deg, #C89B3C, #FDE68A) !important; }
+
+.nav-wage-btn {
+  background: rgba(7, 21, 17, 0.85) !important;
+  border: 1px solid rgba(200, 155, 60, 0.45) !important;
+  color: #FDE68A !important;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4) !important;
+}
+.nav-wage-btn:hover {
+  background: rgba(200, 155, 60, 0.18) !important;
+  border-color: #C89B3C !important;
+}
+
+/* Hero Section */
+.hero {
+  background: transparent !important;
+}
+
+.hero-kicker {
+  background: rgba(7, 21, 17, 0.90) !important;
+  border: 1px solid rgba(200, 155, 60, 0.40) !important;
+  color: #FDE68A !important;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.5) !important;
+}
+
+.pulse-dot {
+  background: #10B981 !important;
+  box-shadow: 0 0 0 5px rgba(16, 185, 129, 0.25) !important;
+}
+
+.hero-label { color: #C89B3C !important; }
+
+.hero-serif-title {
+  color: #FAF7F2 !important;
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.7) !important;
+}
+
+.hero-exec-badge {
+  background: linear-gradient(135deg, #071511 0%, #0b221b 100%) !important;
+  border: 1.5px solid rgba(200, 155, 60, 0.65) !important;
+  color: #FDE68A !important;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6), 0 0 16px rgba(200, 155, 60, 0.2) !important;
+}
+
+.hero-lead { color: #D6D3D1 !important; }
+.hero-lead strong { color: #FAF7F2 !important; }
+
+/* Primary Brass CTA Button */
+.button-primary {
+  background: linear-gradient(135deg, #D7AA48 0%, #C89B3C 100%) !important;
+  color: #0C0A09 !important;
+  border: 1px solid rgba(255, 255, 255, 0.25) !important;
+  box-shadow: 0 10px 25px -5px rgba(200, 155, 60, 0.35) !important;
+  font-weight: 800 !important;
+}
+.button-primary:hover {
+  box-shadow: 0 0 32px rgba(200, 155, 60, 0.55), 0 14px 34px rgba(0, 0, 0, 0.6) !important;
+  transform: translateY(-2px) !important;
+}
+
+.button-ghost {
+  background: rgba(7, 21, 17, 0.85) !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  color: #FAF7F2 !important;
+}
+.button-ghost:hover {
+  background: rgba(18, 54, 44, 0.8) !important;
+  border-color: #C89B3C !important;
+  color: #FDE68A !important;
+}
+
+/* 4K Glass Trust Cards */
+.trust-item {
+  background: linear-gradient(180deg, rgba(18, 54, 44, 0.72) 0%, rgba(11, 34, 27, 0.88) 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.10), 0 18px 45px rgba(0, 0, 0, 0.6) !important;
+  backdrop-filter: blur(20px) !important;
+}
+.trust-item:hover {
+  border-color: rgba(200, 155, 60, 0.45) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15), 0 24px 60px rgba(0, 0, 0, 0.75) !important;
+}
+.trust-value { color: #FAF7F2 !important; }
+.trust-item small { color: #C89B3C !important; }
+
+/* Portrait Stage Card */
+.portrait-card {
+  background: linear-gradient(180deg, rgba(18, 54, 44, 0.85) 0%, rgba(7, 21, 17, 0.95) 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 35px 80px rgba(0, 0, 0, 0.8) !important;
+}
+.portrait-orbit { border-color: rgba(200, 155, 60, 0.22) !important; }
+.portrait-nameplate {
+  background: rgba(7, 21, 17, 0.94) !important;
+  border: 1px solid rgba(200, 155, 60, 0.35) !important;
+}
+.portrait-nameplate strong { color: #FAF7F2 !important; }
+.portrait-nameplate small, .portrait-nameplate span { color: #C89B3C !important; }
+
+.floating-chip {
+  background: rgba(7, 21, 17, 0.94) !important;
+  border: 1px solid rgba(200, 155, 60, 0.40) !important;
+  color: #FAF7F2 !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6) !important;
+}
+.floating-chip i { background: #10B981 !important; }
+
+/* Sections Backgrounds */
+.about, .highlights, .site-footer {
+  background: rgba(7, 21, 17, 0.80) !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+.services, .industries, .contact { background: transparent !important; }
+.section-head h2, .section-title h2 { color: #FAF7F2 !important; }
+.section-head > p { color: #D6D3D1 !important; }
+
+/* Expertise Ribbons */
+.expertise-ribbon {
+  background: rgba(7, 21, 17, 0.85) !important;
+  border-color: rgba(200, 155, 60, 0.2) !important;
+}
+.ribbon-track span { color: #FDE68A !important; }
+.ribbon-track i { background: #C89B3C !important; }
+
+/* Service Cards */
+.service-card-inner {
+  background: linear-gradient(180deg, rgba(18, 54, 44, 0.72) 0%, rgba(11, 34, 27, 0.88) 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.10), 0 20px 50px rgba(0, 0, 0, 0.6) !important;
+  backdrop-filter: blur(20px) !important;
+}
+.service-card-inner:hover {
+  border-color: rgba(200, 155, 60, 0.5) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15), 0 25px 65px rgba(0, 0, 0, 0.8) !important;
+}
+.service-card-inner h3 { color: #FAF7F2 !important; }
+.service-card-inner li { color: #D6D3D1 !important; }
+.card-number {
+  color: #FDE68A !important;
+  background: rgba(200, 155, 60, 0.15) !important;
+  border: 1px solid rgba(200, 155, 60, 0.35) !important;
+}
+
+/* About Quote Card */
+.signature-quote {
+  background: linear-gradient(135deg, rgba(18, 54, 44, 0.85), rgba(7, 21, 17, 0.95)) !important;
+  border: 1px solid rgba(200, 155, 60, 0.40) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.10), 0 20px 50px rgba(0, 0, 0, 0.6) !important;
+  color: #FAF7F2 !important;
+}
+.signature-quote p { color: #FAF7F2 !important; }
+.signature-quote cite { color: #FDE68A !important; }
+.quote-symbol { color: rgba(200, 155, 60, 0.35) !important; }
+
+/* Registration Processes Teaser Card */
+.apprentice-teaser-card {
+  background: linear-gradient(135deg, rgba(18, 54, 44, 0.88), rgba(7, 21, 17, 0.96)) !important;
+  border: 1px solid rgba(200, 155, 60, 0.40) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 25px 60px rgba(0, 0, 0, 0.7) !important;
+}
+.apprentice-teaser-card h2 { color: #FAF7F2 !important; }
+.apprentice-teaser-card p { color: #D6D3D1 !important; }
+.teaser-pill {
+  background: rgba(7, 21, 17, 0.85) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  color: #FAF7F2 !important;
+}
+.teaser-pill.active {
+  background: rgba(200, 155, 60, 0.2) !important;
+  border-color: #C89B3C !important;
+  color: #FDE68A !important;
+}
+
+/* Highlights Items & Direct Consultation */
+.highlight-item {
+  background: linear-gradient(180deg, rgba(18, 54, 44, 0.72) 0%, rgba(11, 34, 27, 0.88) 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+}
+.highlight-item h3 { color: #FAF7F2 !important; }
+.highlight-item p { color: #D6D3D1 !important; }
+.highlight-number { color: #FDE68A !important; }
+
+.mini-contact-card {
+  background: linear-gradient(135deg, rgba(18, 54, 44, 0.9), rgba(7, 21, 17, 0.95)) !important;
+  border: 1px solid rgba(200, 155, 60, 0.35) !important;
+}
+.mini-contact-card span { color: #C89B3C !important; }
+.mini-contact-card a { color: #FAF7F2 !important; }
+.mini-contact-card a:hover { color: #FDE68A !important; }
+
+/* Industries 01-09 Cards */
+.industry-card .tilt-inner {
+  background: linear-gradient(180deg, rgba(18, 54, 44, 0.75) 0%, rgba(11, 34, 27, 0.90) 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.10), 0 16px 40px rgba(0, 0, 0, 0.6) !important;
+}
+.industry-card .tilt-inner:hover {
+  border-color: rgba(200, 155, 60, 0.5) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15), 0 22px 55px rgba(0, 0, 0, 0.75) !important;
+}
+.industry-card h3 { color: #FAF7F2 !important; }
+.industry-card span { color: #FDE68A !important; }
+
+/* Contact Section & Panels */
+.contact-panel {
+  background: linear-gradient(180deg, rgba(18, 54, 44, 0.85) 0%, rgba(7, 21, 17, 0.96) 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.10), 0 30px 80px rgba(0, 0, 0, 0.8) !important;
+}
+.contact-panel h2 { color: #FAF7F2 !important; }
+.contact-panel > p { color: #D6D3D1 !important; }
+
+.action-card {
+  background: rgba(7, 21, 17, 0.85) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+}
+.action-card:hover {
+  background: rgba(200, 155, 60, 0.18) !important;
+  border-color: #C89B3C !important;
+}
+.action-card small { color: #C89B3C !important; }
+.action-card strong { color: #FAF7F2 !important; }
+
+.office-card {
+  background: rgba(7, 21, 17, 0.90) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+}
+.office-card h3 { color: #FAF7F2 !important; }
+.office-card address { color: #D6D3D1 !important; }
+.map-card { border: 1px solid rgba(255, 255, 255, 0.14) !important; }
+
+/* Footer CTA Banner */
+.footer-cta {
+  background: linear-gradient(145deg, rgba(18, 54, 44, 0.92), rgba(7, 21, 17, 0.98)) !important;
+  border: 1px solid rgba(200, 155, 60, 0.40) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 20px 50px rgba(0, 0, 0, 0.7) !important;
+}
+.footer-cta-text h3 { color: #FAF7F2 !important; }
+.footer-cta-text p { color: #D6D3D1 !important; }
+
+/* Footer */
+.site-footer {
+  background: #071511 !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.10) !important;
+  padding: 60px 0 130px !important;
+}
+
+/* Footer Brand & Identity Typography Upgrade */
+.footer-identity strong {
+  color: #FAF7F2 !important;
+  font-family: var(--serif, 'Cinzel', serif) !important;
+  font-size: 21px !important;
+  font-weight: 700 !important;
+  line-height: 1.3 !important;
+  letter-spacing: 0.02em !important;
+}
+
+.footer-identity p {
+  color: #D6D3D1 !important;
+  font-size: 14.5px !important;
+  line-height: 1.65 !important;
+  margin-top: 8px !important;
+  max-width: 440px !important;
+}
+
+.footer-teamline {
+  display: block !important;
+  color: #C89B3C !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.09em !important;
+  text-transform: uppercase !important;
+  margin-top: 10px !important;
+  line-height: 1.5 !important;
+}
+
+/* Footer Navigation Column */
+.footer-links > strong,
+.footer-contact > strong {
+  display: block !important;
+  color: #FAF7F2 !important;
+  font-family: var(--serif, 'Cinzel', serif) !important;
+  font-size: 16.5px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.04em !important;
+  margin-bottom: 16px !important;
+  text-transform: uppercase !important;
+}
+
+.footer-links .footer-nav {
+  display: grid !important;
+  gap: 10px !important;
+}
+
+.footer-links .footer-nav a {
+  color: #D6D3D1 !important;
+  font-size: 14.5px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.01em !important;
+  transition: color 0.2s ease, transform 0.2s ease !important;
+  display: inline-block !important;
+  padding: 2px 0 !important;
+}
+
+.footer-links .footer-nav a:hover {
+  color: #FDE68A !important;
+  transform: translateX(3px) !important;
+}
+
+/* Footer Contact Column */
+.footer-contact {
+  display: grid !important;
+  gap: 11px !important;
+}
+
+.footer-contact a {
+  color: #D6D3D1 !important;
+  font-size: 14.5px !important;
+  font-weight: 500 !important;
+  line-height: 1.5 !important;
+  transition: color 0.2s ease !important;
+}
+
+.footer-contact a:hover {
+  color: #FDE68A !important;
+}
+
+.footer-contact p {
+  color: #A8A29E !important;
+  font-size: 14px !important;
+  line-height: 1.65 !important;
+  margin-top: 4px !important;
+}
+
+/* BCI Statutory Disclaimer Card */
+.bci-disclaimer-card {
+  margin: 36px 0 24px !important;
+  padding: 22px 26px !important;
+  border-radius: 14px !important;
+  background: rgba(18, 54, 44, 0.45) !important;
+  border: 1px solid rgba(200, 155, 60, 0.35) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08) !important;
+}
+
+.bci-disclaimer-card strong {
+  display: block !important;
+  color: #FDE68A !important;
+  font-family: var(--sans, sans-serif) !important;
+  font-size: 13.5px !important;
+  font-weight: 800 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.06em !important;
+  margin-bottom: 8px !important;
+}
+
+.bci-disclaimer-card p {
+  color: #D6D3D1 !important;
+  font-size: 13.5px !important;
+  line-height: 1.7 !important;
+  margin: 0 !important;
+}
+
+/* Footer Bottom Line & Copyright */
+.footer-bottom-line {
+  margin-top: 24px !important;
+  padding-top: 22px !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.10) !important;
+}
+
+.copyright {
+  color: #A8A29E !important;
+  font-size: 13.5px !important;
+  line-height: 1.6 !important;
+  font-weight: 400 !important;
+}
+
+.developer-credit {
+  color: #C89B3C !important;
+  font-weight: 600 !important;
+  margin-left: 6px !important;
+}
+
+/* ShramSetu Modal Notice */
+.shramsetu-dialog {
+  background: linear-gradient(180deg, #12362C 0%, #0B221B 100%) !important;
+  border: 1.5px solid rgba(200, 155, 60, 0.5) !important;
+  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.95) !important;
+  color: #FAF7F2 !important;
+}
+.shramsetu-top h2 { color: #FAF7F2 !important; }
+.shramsetu-section {
+  background: rgba(7, 21, 17, 0.85) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+}
+.shramsetu-section h3 { color: #FAF7F2 !important; }
+.shramsetu-section p { color: #D6D3D1 !important; }
+
+/* Back to top button */
+.float-button.float-top {
+  background: #071511 !important;
+  border: 1px solid rgba(200, 155, 60, 0.5) !important;
+  color: #FDE68A !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6) !important;
+}
+.float-button.float-top:hover {
+  background: #C89B3C !important;
+  color: #0C0A09 !important;
+}
+
+
+/* Contact Action Pills in #contact */
+.contact-action {
+  background: rgba(7, 21, 17, 0.92) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  color: #FAF7F2 !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5) !important;
+}
+
+.contact-action:hover {
+  background: rgba(18, 54, 44, 0.90) !important;
+  border-color: #C89B3C !important;
+  transform: translateY(-2px) !important;
+}
+
+.contact-action small {
+  color: #C89B3C !important;
+}
+
+.contact-action strong {
+  color: #FAF7F2 !important;
+}
+
+.contact-action svg {
+  color: #C89B3C !important;
+}
+
+/* Footer CTA Call Now Button */
+.footer-cta-call {
+  background: linear-gradient(135deg, #D7AA48 0%, #C89B3C 100%) !important;
+  color: #0C0A09 !important;
+  border: 1px solid rgba(255, 255, 255, 0.25) !important;
+  font-weight: 800 !important;
+  box-shadow: 0 6px 18px rgba(200, 155, 60, 0.35) !important;
+}
+
+.footer-cta-call:hover {
+  box-shadow: 0 0 28px rgba(200, 155, 60, 0.55) !important;
+  transform: translateY(-2px) !important;
+}
+
+.footer-cta-copy span {
+  color: #C89B3C !important;
+}
+
+.footer-cta-copy strong {
+  color: #FAF7F2 !important;
+}
+
+.footer-cta-copy p {
+  color: #D6D3D1 !important;
+}
+
+/* Nav Registration Link Pill */
+.nav-reg-btn {
+  background: rgba(7, 21, 17, 0.85) !important;
+  border: 1px solid rgba(200, 155, 60, 0.40) !important;
+  color: #FAF7F2 !important;
+}
+
+.nav-reg-btn:hover {
+  border-color: #C89B3C !important;
+  color: #FDE68A !important;
+}
+
+
+/* =========================================================
+   9+ KEY SECTORS: 4K CINEMATIC PHOTO CARDS
+   ========================================================= */
+.industry-card .tilt-inner {
+  min-height: 175px !important;
+  border-radius: 20px !important;
+  padding: 22px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+  overflow: hidden !important;
+  position: relative !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15), 0 16px 40px rgba(0, 0, 0, 0.75) !important;
+  transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.3s ease, border-color 0.3s ease !important;
+}
+
+.industry-card .tilt-inner:hover {
+  transform: translateY(-5px) scale(1.02) !important;
+  border-color: rgba(200, 155, 60, 0.8) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 22px 55px rgba(0, 0, 0, 0.9), 0 0 24px rgba(200, 155, 60, 0.35) !important;
+}
+
+.industry-card .tilt-inner span {
+  font-family: var(--display) !important;
+  font-size: 13px !important;
+  font-weight: 800 !important;
+  color: #0C0A09 !important;
+  background: linear-gradient(135deg, #D7AA48 0%, #C89B3C 100%) !important;
+  padding: 4px 10px !important;
+  border-radius: 8px !important;
+  display: inline-block !important;
+  width: fit-content !important;
+  border: 1px solid rgba(255, 255, 255, 0.3) !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5) !important;
+}
+
+.industry-card .tilt-inner h3 {
+  font-family: var(--serif) !important;
+  font-size: 19px !important;
+  font-weight: 700 !important;
+  color: #FAF7F2 !important;
+  margin: 0 !important;
+  line-height: 1.3 !important;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9) !important;
+  z-index: 2 !important;
+}
+
+/* 01: Manufacturing Units */
+.industry-a .tilt-inner {
+  background: linear-gradient(180deg, rgba(7, 21, 17, 0.42) 0%, rgba(7, 21, 17, 0.94) 100%),
+              url("https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=600&q=80") center/cover no-repeat !important;
+}
+
+/* 02: Engineering Industries */
+.industry-b .tilt-inner {
+  background: linear-gradient(180deg, rgba(7, 21, 17, 0.42) 0%, rgba(7, 21, 17, 0.94) 100%),
+              url("https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=600&q=80") center/cover no-repeat !important;
+}
+
+/* 03: Packaging Industries */
+.industry-c .tilt-inner {
+  background: linear-gradient(180deg, rgba(7, 21, 17, 0.42) 0%, rgba(7, 21, 17, 0.94) 100%),
+              url("https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=600&q=80") center/cover no-repeat !important;
+}
+
+/* 04: Construction Companies */
+.industry-d .tilt-inner {
+  background: linear-gradient(180deg, rgba(7, 21, 17, 0.42) 0%, rgba(7, 21, 17, 0.94) 100%),
+              url("https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=600&q=80") center/cover no-repeat !important;
+}
+
+/* 05: Security Agencies (Professional Uniformed Security Guard / Officer) */
+.industry-e .tilt-inner {
+  background: linear-gradient(180deg, rgba(7, 21, 17, 0.42) 0%, rgba(7, 21, 17, 0.94) 100%),
+              url("https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/UN_security_COP26.jpg/960px-UN_security_COP26.jpg") center top/cover no-repeat !important;
+}
+
+/* 06: Facility Management Companies */
+.industry-f .tilt-inner {
+  background: linear-gradient(180deg, rgba(7, 21, 17, 0.42) 0%, rgba(7, 21, 17, 0.94) 100%),
+              url("https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=600&q=80") center/cover no-repeat !important;
+}
+
+/* 07: Textile & Chemical Industries */
+.industry-g .tilt-inner {
+  background: linear-gradient(180deg, rgba(7, 21, 17, 0.42) 0%, rgba(7, 21, 17, 0.94) 100%),
+              url("https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=600&q=80") center/cover no-repeat !important;
+}
+
+/* 08: Hotels & Resorts Management */
+.industry-h .tilt-inner {
+  background: linear-gradient(180deg, rgba(7, 21, 17, 0.42) 0%, rgba(7, 21, 17, 0.94) 100%),
+              url("https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=600&q=80") center/cover no-repeat !important;
+}
+
+/* 09: Multinational Companies (MNCs) */
+.industry-i .tilt-inner {
+  background: linear-gradient(180deg, rgba(7, 21, 17, 0.42) 0%, rgba(7, 21, 17, 0.94) 100%),
+              url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=600&q=80") center/cover no-repeat !important;
+}
+
+.industry-card i {
+  background: linear-gradient(90deg, #D7AA48, #C89B3C) !important;
+  height: 2px !important;
+  opacity: 0.9 !important;
+  border-radius: 999px !important;
+  box-shadow: 0 0 8px rgba(200, 155, 60, 0.4) !important;
+}

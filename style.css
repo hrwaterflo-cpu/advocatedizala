@@ -2173,23 +2173,23 @@ body{
   display:block;
   color:var(--fx-navy-950);
   font-family:var(--display);
-  font-size:17px;
+  font-size:20px;
   line-height:1.25;
 }
 .footer-identity p{
   max-width:430px;
   margin:6px 0 0;
   color:#718196;
-  font-size:10px;
+  font-size:14px;
   line-height:1.65;
 }
 .footer-teamline{
   display:block;
   margin-top:10px;
   color:#8997a8;
-  font-size:7.5px;
+  font-size:12px;
   font-weight:800;
-  letter-spacing:.10em;
+  letter-spacing:.08em;
   text-transform:uppercase;
 }
 .footer-links,.footer-contact{
@@ -2202,27 +2202,27 @@ body{
   margin-bottom:12px;
   color:var(--fx-navy-950);
   font-family:var(--display);
-  font-size:11px;
+  font-size:15px;
   font-weight:800;
 }
 .footer-links .footer-nav{
   display:grid;
-  gap:7px;
+  gap:9px;
 }
 .footer-links .footer-nav a{
   width:max-content;
   color:#69798c;
-  font-size:9px;
-  font-weight:700;
+  font-size:14px;
+  font-weight:600;
 }
 .footer-links .footer-nav a:hover{color:var(--fx-blue)}
-.footer-contact{display:grid;gap:7px}
+.footer-contact{display:grid;gap:9px}
 .footer-contact a{
   width:max-content;
   max-width:100%;
   color:#53677e;
-  font-size:9px;
-  font-weight:700;
+  font-size:14px;
+  font-weight:600;
   overflow-wrap:anywhere;
 }
 .footer-contact a:hover{color:var(--fx-blue)}
@@ -2230,8 +2230,8 @@ body{
   max-width:330px;
   margin:2px 0 0;
   color:#8491a0;
-  font-size:8.5px;
-  line-height:1.55;
+  font-size:13.5px;
+  line-height:1.6;
 }
 .footer-bottom-line{
   padding-top:17px;
@@ -2240,8 +2240,8 @@ body{
 .copyright{
   margin:0;
   color:#8a96a5;
-  font-size:8px;
-  line-height:1.55;
+  font-size:13px;
+  line-height:1.6;
   letter-spacing:.01em;
 }
 .developer-credit{
@@ -3558,12 +3558,12 @@ body.menu-open .site-header.scrolled {
 /* Bar Council of India Statutory Disclaimer Card */
 .bci-disclaimer-card {
   margin: 28px 0 22px;
-  padding: 16px 20px;
+  padding: 20px 24px;
   border-radius: 12px;
   background: rgba(7, 25, 45, 0.04);
   border: 1px solid rgba(7, 25, 45, 0.1);
-  font-size: 11px;
-  line-height: 1.65;
+  font-size: 13.5px;
+  line-height: 1.7;
   color: #64748b;
   text-align: left;
 }
@@ -3572,11 +3572,11 @@ body.menu-open .site-header.scrolled {
   display: block;
   color: var(--fx-navy-950);
   font-family: var(--display);
-  font-size: 11.5px;
+  font-size: 13.5px;
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  margin-bottom: 6px;
+  margin-bottom: 8px;
 }
 
 .bci-disclaimer-card p {
