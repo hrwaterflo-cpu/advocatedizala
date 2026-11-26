@@ -327,7 +327,8 @@
 
 </head>
 
-<body>
+<body id="top">
+  <div id="page-top" style="position: absolute; top: 0; left: 0; width: 1px; height: 1px; pointer-events: none;" aria-hidden="true"></div>
   <a class="skip-link" href="#main-content">Skip to content</a>
 
   <div class="shramsetu-notice" id="shramsetu-popup" role="dialog" aria-modal="true" aria-labelledby="shramsetu-title" aria-describedby="shramsetu-description" hidden>
@@ -404,7 +405,7 @@
     <span class="ambient ambient-sky"></span>
   </div>
 
-  <header class="site-header" id="top">
+  <header class="site-header">
     <div class="container nav-shell">
       <a class="brand" href="#home" aria-label="Divyarajsinh Zala (Advocate) home">
         <span class="brand-seal" aria-hidden="true">DZ</span>
@@ -421,8 +422,8 @@
       <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
         <a href="#about">Profile</a>
         <a href="#services">Expertise</a>
-        <a href="registration-process.html" class="nav-apprentice-btn">
-          <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
+        <a href="registration-process.html" class="nav-apprentice-btn" title="Statutory Registration Process Hub">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
           Registration Process
         </a>
         <a href="minimum-wage-gujarat.html" class="nav-wage-btn" title="Gujarat Minimum Wage Revision Circular">
@@ -430,6 +431,10 @@
         </a>
         <a href="#highlights">Highlights</a>
         <a href="#industries">Industries</a>
+        <a href="#visiting-card" class="nav-vcard-btn" title="View 3D Interactive Visiting Card">
+          <span class="nav-vcard-icon" aria-hidden="true">📇</span>
+          <span>Visiting Card</span>
+        </a>
         <a href="#contact">Contact</a>
         <a class="nav-whatsapp" href="https://wa.me/919904735167?text=Hello%20Divyarajsinh%20Zala%20(Advocate),%20I%20need%20assistance%20regarding%20Labour%20Laws%20and%20Compliance." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
           WhatsApp
@@ -881,6 +886,146 @@
                 loading="lazy"
                 referrerpolicy="no-referrer-when-downgrade"></iframe>
             </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         DIGITAL VISITING CARD (3D INTERACTIVE FLIP CARD)
+         ========================================================= -->
+    <section class="visiting-card-section" id="visiting-card" aria-label="Interactive Digital Visiting Card">
+      <div class="container">
+        <div class="visiting-card-wrap">
+          <div class="visiting-card-intro">
+            <span class="visiting-card-badge">Digital Visiting Card</span>
+            <h2 class="visiting-card-title">Advocate Divyarajsinh Zala</h2>
+            <p class="visiting-card-subtitle">Click or tap anywhere on the card to flip between Front &amp; Back</p>
+          </div>
+
+          <!-- 3D Perspective Card Stage -->
+          <div class="vcard-stage">
+            <div class="vcard-flipper" id="vcard-flipper" role="button" tabindex="0" aria-label="Interactive 3D Visiting Card. Click or press enter to flip between front credentials and back QR code." aria-pressed="false" onclick="this.classList.toggle('is-flipped'); this.setAttribute('aria-pressed', this.classList.contains('is-flipped'));" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault(); this.click();}">
+
+              <!-- FRONT SIDE OF VISITING CARD -->
+              <div class="vcard-face vcard-front">
+                <div class="vcard-foil-sheen" aria-hidden="true"></div>
+                
+                <div class="vcard-front-top">
+                  <div class="vcard-seal">
+                    <span class="vcard-seal-text">DZ</span>
+                  </div>
+                  <div class="vcard-firm-meta">
+                    <span class="vcard-firm-name">DIVYARAJSINH ZALA &amp; TEAM</span>
+                    <span class="vcard-firm-sub">Advocates &amp; Labour Laws Consultants</span>
+                  </div>
+                  <span class="vcard-country-tag">GUJARAT · INDIA</span>
+                </div>
+
+                <div class="vcard-front-mid">
+                  <h3 class="vcard-lawyer-name">DIVYARAJSINH ZALA</h3>
+                  <div class="vcard-pill-row">
+                    <span class="vcard-pill">ADVOCATE</span>
+                    <span class="vcard-pill-sep">·</span>
+                    <span class="vcard-pill">LABOUR LAWS CONSULTANT</span>
+                    <span class="vcard-pill-sep">·</span>
+                    <span class="vcard-pill">LEGAL ADVISOR</span>
+                  </div>
+                  <div class="vcard-gold-rule" aria-hidden="true">
+                    <span></span><i>♦</i><span></span>
+                  </div>
+                </div>
+
+                <div class="vcard-front-bottom">
+                  <div class="vcard-info-col">
+                    <div class="vcard-info-item">
+                      <span class="vcard-icon">📞</span>
+                      <div>
+                        <strong>+91 99047 35167</strong>
+                      </div>
+                    </div>
+                    <div class="vcard-info-item">
+                      <span class="vcard-icon">✉️</span>
+                      <span>advocate.dizala1@gmail.com</span>
+                    </div>
+                  </div>
+
+                  <div class="vcard-info-col vcard-info-address">
+                    <span class="vcard-icon">📍</span>
+                    <address>
+                      Dwarika Empire, Office No. 302, Opp. Rashtriya Shala, Manhar Plot, Rajkot - 360002
+                    </address>
+                  </div>
+                </div>
+
+                <div class="vcard-flip-hint">
+                  <span>↻ Click / Tap to Flip for QR &amp; Services</span>
+                </div>
+              </div>
+
+              <!-- BACK SIDE OF VISITING CARD -->
+              <div class="vcard-face vcard-back">
+                <div class="vcard-foil-sheen" aria-hidden="true"></div>
+
+                <div class="vcard-back-top">
+                  <div class="vcard-back-branding">
+                    <span class="vcard-seal-mini">DZ</span>
+                    <strong>PRACTICE AREAS &amp; INSTANT SAVE</strong>
+                  </div>
+                  <span class="vcard-back-tag">SCAN &amp; SAVE</span>
+                </div>
+
+                <div class="vcard-back-body">
+                  <!-- QR Code Column -->
+                  <div class="vcard-qr-box">
+                    <div class="vcard-qr-frame">
+                      <img src="assets/qr-vcard.svg" alt="Scan QR Code to save contact" width="110" height="110" loading="lazy">
+                    </div>
+                    <span class="vcard-qr-label">Scan to Save Contact</span>
+                  </div>
+
+                  <!-- Services & Highlights Column -->
+                  <div class="vcard-back-services">
+                    <h4>Core Legal &amp; Compliance Services:</h4>
+                    <ul class="vcard-services-list">
+                      <li>Factories Act, 1948 &amp; Gujarat Rules</li>
+                      <li>EPF &amp; ESIC Statutory Compliance</li>
+                      <li>Contract Labour (Regulation &amp; Abolition) Act</li>
+                      <li>Apprenticeship NAPS-2 Portal Registration</li>
+                      <li>Industrial Disputes &amp; Labour Court Matters</li>
+                    </ul>
+
+                    <div class="vcard-back-actions">
+                      <a class="vcard-act-btn vcard-act-call" href="tel:+919904735167" onclick="event.stopPropagation()">
+                        <span>📞 Call</span>
+                      </a>
+                      <a class="vcard-act-btn vcard-act-wa" href="https://wa.me/919904735167?text=Hello%20Divyarajsinh%20Zala%20(Advocate),%20I%20scanned%20your%20visiting%20card." target="_blank" rel="noopener" onclick="event.stopPropagation()">
+                        <span>💬 WhatsApp</span>
+                      </a>
+                      <a class="vcard-act-btn vcard-act-vcf" href="contact.vcf" download="Divyarajsinh-Zala-Advocate.vcf" onclick="event.stopPropagation()">
+                        <span>📥 Save vCard</span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="vcard-flip-hint">
+                  <span>↺ Click / Tap to Flip Front</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Flip Controls Pill under card -->
+          <div class="vcard-controls">
+            <button type="button" class="vcard-toggle-btn" id="vcard-toggle-btn" onclick="document.getElementById('vcard-flipper').classList.toggle('is-flipped');">
+              <span class="vcard-btn-icon">↻</span> Flip Visiting Card
+            </button>
+            <a class="vcard-download-btn" href="contact.vcf" download="Divyarajsinh-Zala-Advocate.vcf">
+              <span class="vcard-btn-icon">📥</span> Download vCard (.vcf)
+            </a>
           </div>
 
         </div>

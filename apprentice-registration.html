@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Step-by-step Apprenticeship Registration Guide for Candidates and Employers under the Apprentices Act, 1961 and NAPS-2. Divyarajsinh Zala (Advocate).">
-  <meta name="theme-color" content="#fcfaf6">
-  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#051814">
+  <meta name="color-scheme" content="dark">
 
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://advocatedizala.in/apprentice-registration.html">
@@ -36,33 +36,37 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@500;600;700;800&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="4k-theme.css">
 
   <style>
     /* =========================================================
-       PREMIUM DEDICATED APPRENTICESHIP GUIDE THEME
-       Decent, Executive Corporate Palette (Navy, Slate, Champagne Gold, Muted Emerald)
+       PREMIUM DEDICATED APPRENTICESHIP GUIDE THEME (4K Emerald & Gold)
        ========================================================= */
 
     :root {
-      --guide-navy: #0a1b2d;
-      --guide-slate: #15324d;
-      --guide-blue: #1a5ea8;
-      --guide-blue-light: #eaf2fb;
-      --guide-gold: #b58d3d;
-      --guide-gold-soft: #fdf6e9;
-      --guide-emerald: #167a5b;
-      --guide-emerald-soft: #eaf7f2;
-      --guide-bg: #fcfaf6;
-      --guide-card-bg: #ffffff;
-      --guide-border: rgba(21, 50, 77, 0.12);
-      --guide-border-subtle: rgba(21, 50, 77, 0.07);
-      --guide-text-main: #14283c;
-      --guide-text-muted: #56697d;
+      --guide-navy: #FAF7F2;
+      --guide-slate: #0C241D;
+      --guide-blue: #FDE68A;
+      --guide-blue-light: rgba(200, 155, 60, 0.15);
+      --guide-gold: #D7AA48;
+      --guide-gold-soft: rgba(200, 155, 60, 0.2);
+      --guide-emerald: #10B981;
+      --guide-emerald-soft: rgba(16, 185, 129, 0.18);
+      --guide-bg: #051814;
+      --guide-card-bg: rgba(12, 36, 29, 0.85);
+      --guide-border: rgba(200, 155, 60, 0.25);
+      --guide-border-subtle: rgba(255, 255, 255, 0.08);
+      --guide-text-main: #FAF7F2;
+      --guide-text-muted: #D6D3D1;
     }
 
     body {
-      background-color: var(--guide-bg);
-      color: var(--guide-text-main);
+      background-color: #051814 !important;
+      background-image: 
+        radial-gradient(circle at 18% 12%, rgba(20, 78, 60, 0.35) 0%, transparent 45%),
+        radial-gradient(circle at 82% 88%, rgba(200, 155, 60, 0.12) 0%, transparent 50%),
+        radial-gradient(circle at 50% 50%, rgba(10, 42, 33, 0.6) 0%, transparent 100%) !important;
+      color: #FAF7F2 !important;
     }
 
     /* Sticky Top Header */
@@ -70,12 +74,12 @@
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(255, 255, 255, 0.94);
+      background: rgba(5, 24, 20, 0.92) !important;
       backdrop-filter: blur(20px);
       -webkit-backdrop-filter: blur(20px);
-      border-bottom: 1px solid var(--guide-border);
-      box-shadow: 0 4px 20px rgba(10, 27, 45, 0.05);
-      padding: 12px 0;
+      border-bottom: 1px solid rgba(200, 155, 60, 0.25) !important;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5) !important;
+      padding: 14px 0;
     }
 
     .apprentice-header-inner {
@@ -96,23 +100,25 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 9px 18px;
+      padding: 7px 16px;
       border-radius: 999px;
-      background: linear-gradient(135deg, #0a1b2d, #173859);
-      color: #ffffff;
+      background: rgba(255, 255, 255, 0.08) !important;
+      border: 1px solid rgba(200, 155, 60, 0.45) !important;
+      color: #FDE68A !important;
       font-family: var(--display);
       font-size: 13px;
       font-weight: 700;
       text-decoration: none;
-      box-shadow: 0 4px 14px rgba(10, 27, 45, 0.18);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
       transition: all .22s cubic-bezier(.2,.8,.2,1);
     }
 
     .btn-back-home:hover {
-      background: linear-gradient(135deg, #1a5ea8, #2a7cd6);
+      background: rgba(200, 155, 60, 0.25) !important;
+      border-color: #FDE68A !important;
+      color: #FFFFFF !important;
       transform: translateX(-3px);
-      box-shadow: 0 6px 18px rgba(26, 94, 168, 0.28);
-      color: #ffffff;
+      box-shadow: 0 4px 16px rgba(200, 155, 60, 0.35);
     }
 
     .btn-back-home svg {
@@ -127,11 +133,11 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      padding: 8px 14px;
+      padding: 7px 14px;
       border-radius: 999px;
-      background: #f2f7fc;
-      border: 1px solid rgba(26, 94, 168, 0.2);
-      color: var(--guide-blue);
+      background: rgba(18, 54, 44, 0.85) !important;
+      border: 1px solid rgba(200, 155, 60, 0.4) !important;
+      color: #FAF7F2 !important;
       font-family: var(--display);
       font-size: 12.5px;
       font-weight: 700;
@@ -140,8 +146,34 @@
     }
 
     .header-office-call:hover {
-      background: #e4effb;
+      background: rgba(24, 70, 58, 0.95) !important;
+      border-color: #FDE68A !important;
+      color: #FDE68A !important;
       transform: translateY(-1px);
+    }
+
+    .timeline-step-card {
+      background: rgba(12, 36, 29, 0.85) !important;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(200, 155, 60, 0.25) !important;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.45) !important;
+      color: #FAF7F2 !important;
+    }
+
+    .timeline-step-card:hover {
+      border-color: rgba(200, 155, 60, 0.6) !important;
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.6), 0 0 20px rgba(200, 155, 60, 0.2) !important;
+    }
+
+    .step-card-top h4 {
+      color: #FAF7F2 !important;
+    }
+
+    .step-phase-badge {
+      background: rgba(200, 155, 60, 0.18) !important;
+      border: 1px solid rgba(200, 155, 60, 0.35) !important;
+      color: #FDE68A !important;
     }
 
     /* Page Hero */

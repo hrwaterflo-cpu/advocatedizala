@@ -219,5 +219,28 @@ document.addEventListener("DOMContentLoaded", () => {
   updateFloatTop();
   window.addEventListener("scroll", updateFloatTop, { passive: true });
 
+  // Smooth scroll back to top handler (fixes #top hash without scrolling bug)
+  document.querySelectorAll('.float-top, a[href="#top"], a[href="#page-top"]').forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      if (window.location.hash) {
+        history.replaceState(null, null, window.location.pathname);
+      }
+    });
+  });
+
+  // Smooth scroll for visiting card nav link
+  document.querySelectorAll('a[href="#visiting-card"]').forEach((link) => {
+    link.addEventListener("click", (e) => {
+      const vcard = document.getElementById("visiting-card");
+      if (vcard) {
+        e.preventDefault();
+        vcard.scrollIntoView({ behavior: "smooth", block: "start" });
+        history.replaceState(null, null, "#visiting-card");
+      }
+    });
+  });
+
 });
 

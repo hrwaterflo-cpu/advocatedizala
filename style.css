@@ -3583,20 +3583,4 @@ body.menu-open .site-header.scrolled {
   margin: 0;
 }
 
-/* Navigation spacing for 1200px - 1380px laptops (prevents awkward two-line wrap) */
-@media (min-width: 901px) and (max-width: 1380px) {
-  .nav-shell {
-    gap: 12px;
-  }
-  .main-nav {
-    gap: 14px !important;
-  }
-  .main-nav a {
-    font-size: 13.5px !important;
-    padding: 6px 8px !important;
-  }
-  .nav-wage-btn {
-    padding: 6px 12px !important;
-    font-size: 12px !important;
-  }
-}
+/* Navigation spacing managed in 4k-theme.css */
