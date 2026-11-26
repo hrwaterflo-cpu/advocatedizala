@@ -485,20 +485,265 @@ body {
   margin-left: 6px !important;
 }
 
-/* ShramSetu Modal Notice */
+/* =========================================================
+   STATUTORY POPUP: SHRAMSETU + ESIC COMPULSORY 4K REDESIGN
+   ========================================================= */
 .shramsetu-dialog {
-  background: linear-gradient(180deg, #12362C 0%, #0B221B 100%) !important;
-  border: 1.5px solid rgba(200, 155, 60, 0.5) !important;
-  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.95) !important;
+  background: linear-gradient(175deg, rgba(18, 54, 44, 0.98) 0%, rgba(7, 21, 17, 0.99) 100%) !important;
+  border: 1.5px solid rgba(200, 155, 60, 0.55) !important;
+  box-shadow: 0 35px 100px rgba(0, 0, 0, 0.92), 0 0 35px rgba(200, 155, 60, 0.20) !important;
+  border-radius: 26px !important;
+  overflow: hidden !important;
   color: #FAF7F2 !important;
 }
-.shramsetu-top h2 { color: #FAF7F2 !important; }
-.shramsetu-section {
-  background: rgba(7, 21, 17, 0.85) !important;
-  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+
+.shramsetu-dialog::before {
+  background: linear-gradient(90deg, #C89B3C, #FDE68A 35%, #10B981 70%, #059669) !important;
+  height: 6px !important;
 }
-.shramsetu-section h3 { color: #FAF7F2 !important; }
-.shramsetu-section p { color: #D6D3D1 !important; }
+
+.shramsetu-top {
+  background: linear-gradient(135deg, rgba(7, 21, 17, 0.95), rgba(18, 54, 44, 0.95)) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.10) !important;
+  padding: 24px 64px 18px 28px !important;
+}
+
+.shramsetu-alert-icon {
+  background: linear-gradient(145deg, #FDE68A, #C89B3C) !important;
+  color: #0C0A09 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 6px 18px rgba(200, 155, 60, 0.4) !important;
+}
+
+.shramsetu-badge {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  color: #FAF7F2 !important;
+  font-weight: 700 !important;
+}
+
+.shramsetu-badge.shramsetu-badge-gold {
+  background: rgba(200, 155, 60, 0.18) !important;
+  border: 1px solid rgba(200, 155, 60, 0.5) !important;
+  color: #FDE68A !important;
+}
+
+.shramsetu-top h2 {
+  font-family: var(--serif, 'Cinzel', serif) !important;
+  color: #FAF7F2 !important;
+  font-size: clamp(21px, 2.8vw, 30px) !important;
+  font-weight: 700 !important;
+  line-height: 1.25 !important;
+  letter-spacing: -0.01em !important;
+}
+
+.shramsetu-required {
+  color: #D7AA48 !important;
+  font-size: 13.5px !important;
+  font-weight: 600 !important;
+  display: block !important;
+  margin-top: 6px !important;
+}
+
+/* Dual Feature Cards Grid */
+.shramsetu-dual-grid {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  gap: 12px !important;
+  margin-bottom: 12px !important;
+}
+
+.shramsetu-card {
+  background: rgba(18, 54, 44, 0.65) !important;
+  border: 1px solid rgba(200, 155, 60, 0.35) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.10), 0 8px 24px rgba(0, 0, 0, 0.4) !important;
+  border-radius: 16px !important;
+  padding: 16px 18px !important;
+  transition: transform 0.2s ease, border-color 0.2s ease !important;
+}
+
+.shramsetu-card:hover {
+  transform: translateY(-2px) !important;
+  border-color: rgba(200, 155, 60, 0.65) !important;
+}
+
+.shramsetu-card-header {
+  margin-bottom: 8px !important;
+}
+
+.shramsetu-card-badge {
+  display: inline-block !important;
+  padding: 3px 9px !important;
+  border-radius: 999px !important;
+  font-size: 10.5px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  background: rgba(16, 185, 129, 0.20) !important;
+  border: 1px solid rgba(16, 185, 129, 0.45) !important;
+  color: #34D399 !important;
+  margin-bottom: 6px !important;
+}
+
+.shramsetu-card-badge.shramsetu-badge-urgent {
+  background: rgba(200, 155, 60, 0.22) !important;
+  border: 1px solid rgba(200, 155, 60, 0.55) !important;
+  color: #FDE68A !important;
+}
+
+.shramsetu-card h3 {
+  color: #FAF7F2 !important;
+  font-size: 17px !important;
+  font-weight: 700 !important;
+  margin: 0 !important;
+  letter-spacing: -0.01em !important;
+}
+
+.shramsetu-card p {
+  color: #D6D3D1 !important;
+  font-size: 13px !important;
+  line-height: 1.55 !important;
+  margin: 6px 0 0 !important;
+}
+
+/* Gujarati Section in Modal */
+.shramsetu-section-gu {
+  background: linear-gradient(135deg, rgba(14, 42, 34, 0.85), rgba(7, 21, 17, 0.95)) !important;
+  border: 1px solid rgba(16, 185, 129, 0.35) !important;
+  border-radius: 16px !important;
+  padding: 16px 20px !important;
+}
+
+.shramsetu-gu-head {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  margin-bottom: 6px !important;
+}
+
+.shramsetu-section-gu .shramsetu-section-label {
+  color: #34D399 !important;
+  font-size: 11.5px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.08em !important;
+}
+
+.shramsetu-gu-badge {
+  font-size: 10.5px !important;
+  padding: 2px 8px !important;
+  border-radius: 999px !important;
+  background: rgba(200, 155, 60, 0.20) !important;
+  border: 1px solid rgba(200, 155, 60, 0.40) !important;
+  color: #FDE68A !important;
+  font-weight: 700 !important;
+}
+
+.shramsetu-section-gu h3 {
+  color: #FAF7F2 !important;
+  font-size: 17px !important;
+  font-weight: 700 !important;
+  margin: 0 0 6px !important;
+}
+
+.shramsetu-section-gu p {
+  color: #E7E5E4 !important;
+  font-size: 13.5px !important;
+  line-height: 1.6 !important;
+}
+
+/* Modal Actions */
+.shramsetu-actions {
+  display: grid !important;
+  grid-template-columns: 1.2fr 1fr !important;
+  gap: 12px !important;
+  margin-top: 14px !important;
+}
+
+.shramsetu-action {
+  min-height: 48px !important;
+  border-radius: 999px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  font-size: 14px !important;
+  font-weight: 800 !important;
+  text-decoration: none !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.shramsetu-action:hover {
+  transform: translateY(-2px) !important;
+}
+
+.shramsetu-action-wa {
+  background: linear-gradient(135deg, #059669 0%, #10B981 100%) !important;
+  color: #FFFFFF !important;
+  border: 1px solid rgba(255, 255, 255, 0.25) !important;
+  box-shadow: 0 8px 24px rgba(16, 185, 129, 0.35) !important;
+}
+
+.shramsetu-action-wa:hover {
+  box-shadow: 0 12px 30px rgba(16, 185, 129, 0.55) !important;
+}
+
+.shramsetu-action-contact {
+  background: linear-gradient(135deg, #D7AA48 0%, #C89B3C 100%) !important;
+  color: #0C0A09 !important;
+  border: 1px solid rgba(255, 255, 255, 0.3) !important;
+  box-shadow: 0 8px 24px rgba(200, 155, 60, 0.35) !important;
+}
+
+.shramsetu-action-contact:hover {
+  box-shadow: 0 12px 30px rgba(200, 155, 60, 0.55) !important;
+}
+
+.shramsetu-footer-note {
+  margin-top: 12px !important;
+  text-align: center !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.10) !important;
+  padding-top: 10px !important;
+}
+
+.shramsetu-footer-note p {
+  color: #FAF7F2 !important;
+  font-size: 12.5px !important;
+  margin: 0 !important;
+}
+
+.shramsetu-footer-note span {
+  color: #C89B3C !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  display: block !important;
+  margin-top: 3px !important;
+}
+
+.shramsetu-close {
+  background: rgba(255, 255, 255, 0.12) !important;
+  border: 1px solid rgba(200, 155, 60, 0.4) !important;
+  color: #FAF7F2 !important;
+}
+
+.shramsetu-close:hover {
+  background: rgba(200, 155, 60, 0.3) !important;
+  color: #FFFFFF !important;
+}
+
+@media (max-width: 680px) {
+  .shramsetu-dual-grid {
+    grid-template-columns: 1fr !important;
+  }
+  .shramsetu-actions {
+    grid-template-columns: 1fr !important;
+  }
+  .shramsetu-top {
+    padding: 24px 54px 18px 20px !important;
+  }
+  .shramsetu-top h2 {
+    font-size: 22px !important;
+  }
+}
 
 /* Back to top button */
 .float-button.float-top {
